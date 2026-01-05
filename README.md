@@ -13,7 +13,7 @@ Soy una apasionada por la tecnología y la resolución de problemas lógicos. Ac
 - **Herramientas:** Git, GitHub, VS Code.
 
 ### 📚 Educación:
-- **Técnico de Nivel Superior en Informática m/ Programación** | Ceuc Ucn | 2024 - presente.
+- **Técnico de Nivel Superior en Informática m/ Programación** | CEDUC UCN | 2024 - presente.
 
 ---
 
